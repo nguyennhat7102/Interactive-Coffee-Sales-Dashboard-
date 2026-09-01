@@ -3,15 +3,15 @@
 ## 1. Kỹ năng hợp nhất dữ liệu (XLOOKUP, INDEX MATCH 2D)
 
 **Yêu cầu của doanh nghiệp:**
-> "Chúng ta có dữ liệu bán hàng nhưng thông tin khách hàng và thông tin sản phẩm lại nằm ở các file/hệ thống khác nhau. Làm sao để tôi có một bức tranh toàn diện về từng đơn hàng để phân tích?"
+> "Chúng ta có dữ liệu bán hàng nhưng thông tin khách hàng và thông tin sản phẩm lại nằm ở các file/hệ thống khác nhau. Làm sao để chúng ta có một bức tranh toàn diện về từng đơn hàng để phân tích?"
 
-**Câu hỏi thực tế bạn phải trả lời:**
+**Technical phải hiểu**
 
 - **Làm sao để đồng nhất dữ liệu?**
-  Bạn phải liên kết mã đơn hàng với thông tin chi tiết của khách hàng (Tên, Quốc gia, Email) và sản phẩm (Loại hạt, Kiểu rang, Kích cỡ, Giá bán) để tạo ra một "Nguồn sự thật duy nhất" (Single Source of Truth) không sai lệch.
+  Phải liên kết mã đơn hàng với thông tin chi tiết của khách hàng (Tên, Quốc gia, Email) và sản phẩm (Loại hạt, Kiểu rang, Kích cỡ, Giá bán) để tạo ra một "Nguồn sự thật duy nhất" (Single Source of Truth) không sai lệch.
 
 - **Làm sao để xử lý dữ liệu lỗi/khuyết thiếu?**
-  Doanh nghiệp yêu cầu báo cáo phải sạch sẽ. Bạn phải giải quyết các vấn đề như:
+  Doanh nghiệp yêu cầu báo cáo phải sạch sẽ. Phải giải quyết các vấn đề như:
   - Khách hàng không có email thì hiển thị thế nào để không bị lỗi hệ thống? (Sử dụng hàm logic `IF` lồng `XLOOKUP` để thay thế số 0 bằng khoảng trắng)
   - Chuyển đổi các mã viết tắt khó hiểu (ROB, EXE, M, D) thành tên gọi chuẩn hóa hiển thị trên báo cáo (Robusta, Excelsa, Medium, Dark)
 
@@ -20,9 +20,9 @@
 ## 2. Biểu đồ xu hướng doanh số theo thời gian và loại sản phẩm (Line Chart: Total Sales over Time)
 
 **Yêu cầu của doanh nghiệp:**
-> "Tôi muốn biết tình hình sức khỏe tài chính và danh mục sản phẩm của chúng ta."
+> "Chúng ta muốn biết tình hình sức khỏe tài chính và danh mục sản phẩm của chúng ta."
 
-**Câu hỏi thực tế bạn phải trả lời:**
+**Technical phải hiểu**
 
 - **Xu hướng doanh thu tổng thể đang tăng hay giảm?**
   Doanh số tăng trưởng qua các tháng/năm như thế nào? Có tính chu kỳ hay mùa vụ không?
@@ -37,7 +37,7 @@
 **Yêu cầu của doanh nghiệp:**
 > "Thị trường nào đang hoạt động hiệu quả nhất?"
 
-**Câu hỏi thực tế bạn phải trả lời:**
+**Technical phải hiểu**
 
 - **Thị trường nào đóng góp doanh thu lớn nhất?**
   Cơ cấu doanh thu giữa 3 thị trường Mỹ (US), Ireland, và Vương quốc Anh (UK) chênh lệch như thế nào?
@@ -52,7 +52,7 @@
 **Yêu cầu của doanh nghiệp:**
 > "Chúng ta có bị phụ thuộc vào một vài khách hàng lớn không?"
 
-**Câu hỏi thực tế bạn phải trả lời:**
+**Technical phải hiểu**
 
 - **Ai là khách hàng VIP (Key Accounts) của chúng ta?**
   5 khách hàng đóng góp nhiều tiền nhất là những ai?
@@ -65,9 +65,9 @@
 ## 5. Bộ lọc tương tác (Slicers & Timeline)
 
 **Yêu cầu của doanh nghiệp:**
-> "Tôi muốn tự mình đào sâu dữ liệu (drill-down) theo các giả thuyết kinh doanh mà không cần phải nhờ đến dân kỹ thuật viết code lại từ đầu."
+> " Anh muốn tự mình đào sâu dữ liệu (drill-down) theo các nghiệp vụ giả thuyết kinh doanh bên anh mà không cần phải nhờ đến dân kỹ thuật viết code lại từ đầu."
 
-**Câu hỏi thực tế bạn giúp họ tự trả lời:**
+**Technical phải hiểu**
 
 - **Chương trình Thẻ thành viên (Loyalty Program) có thực sự hiệu quả?**
   *(Bộ lọc Loyalty Card = Yes/No)*
