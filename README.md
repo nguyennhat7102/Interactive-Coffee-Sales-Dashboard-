@@ -1,4 +1,11 @@
 # Bảng Điều Khiển Doanh Số Bán Cà Phê Tương Tác (Interactive Coffee Sales Dashboard)
+### 🛠️ Tech Stack
+
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
+
+### 📊 Dashboard Preview
+
+![Coffee Sales Dashboard](img/dashboard.png)
 
 ## Mục tiêu dự án
 
