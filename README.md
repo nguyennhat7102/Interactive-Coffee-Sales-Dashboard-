@@ -16,6 +16,8 @@ Xây dựng một Bảng điều khiển doanh số bán cà phê tương tác c
 - Phân tích bằng Pivot Table & Pivot Chart
 - Thiết kế Dashboard tương tác hoàn chỉnh
 
+[Triển khai nhiệm vụ](./task_implementation.md)
+
 ## Dữ liệu đầu vào
 
 File Excel chứa dữ liệu bán hạt cà phê, tổ chức thành 3 bảng/sheet:
