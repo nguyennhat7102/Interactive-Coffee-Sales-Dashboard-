@@ -53,7 +53,7 @@ Khóa chính: `Product ID`. Các trường: Coffee Type, Roast Type, Size, Unit 
   - `M` → Medium
   - `L` → Light
   - `D` → Dark
-- **Loyalty Card:** dùng `XLOOKUP` theo `Customer ID` để xác định `Yes` / `No`.
+- **Loyalty Card:** dùng `XLOOKUP` theo `Customer ID` để xác định `Yes` / `No`, hoặc có thể dùng index-match để tìm. 
 
 ---
 
@@ -82,13 +82,6 @@ Khóa chính: `Product ID`. Các trường: Coffee Type, Roast Type, Size, Unit 
 
 **Pivot Chart:** Line Chart.
 
-**Định dạng nâng cao:**
-- Ẩn toàn bộ nút trường trên biểu đồ.
-- Nền màu tím nhạt, chữ màu tím đậm.
-- Tiêu đề trục đứng: "USD".
-- Tiêu đề biểu đồ: "Total Sales over Time".
-- Màu riêng cho 4 đường: Liberica (Vàng), Excelsa (Nâu), Arabica (Xanh dương), Robusta (Đỏ).
-
 ### Biểu đồ 2: Doanh số theo Quốc gia (Sales by Country)
 
 **Pivot Table:** tổng doanh số theo từng quốc gia.
@@ -97,10 +90,6 @@ Khóa chính: `Product ID`. Các trường: Coffee Type, Roast Type, Size, Unit 
 
 **Pivot Chart:** Horizontal Bar Chart.
 
-**Định dạng nâng cao:**
-- Ẩn các nút trường, xóa Legend.
-- 3 tông màu xanh lá cây đậm nhạt khác nhau cho 3 quốc gia.
-- Data Labels đặt Outside End, định dạng USD.
 
 ### Biểu đồ 3: Top 5 Khách hàng hàng đầu (Top 5 Customers)
 
@@ -121,22 +110,7 @@ Khóa chính: `Product ID`. Các trường: Coffee Type, Roast Type, Size, Unit 
 - Chèn Shape khối màu tím đậm (RGB: 60, 20, 100) làm thanh tiêu đề, nội dung "Coffee Sales Dashboard", chữ trắng, căn giữa, phóng to.
 
 ### Tích hợp Timeline
-
-- Chèn Timeline dựa trên **Order Date**.
-- Thiết kế Timeline Style riêng (Purple Timeline Style):
-  - Font: Calibri Body.
-  - Viền và nền màu tím đậm, chữ trắng.
-  - Khoảng thời gian được chọn: viền trắng nổi bật, nền tím sáng.
-  - Vùng không chọn: màu xám nhạt.
-
 ### Tích hợp Slicers
-
-- Chèn 3 Slicer: **Roast Type Name**, **Size**, **Loyalty Card**.
-- Bố cục:
-  - Roast Type Name: 3 cột, 1 hàng.
-  - Size: 2 cột, 2 hàng.
-- Thiết kế Slicer Style riêng (Purple Slicer Style): nền tím đậm, chữ trắng, viền trắng khi click chọn.
-
 ### Kết nối đồng bộ (Report Connections)
 
 - Cấu hình kết nối báo cáo cho Timeline và cả 3 Slicer.
